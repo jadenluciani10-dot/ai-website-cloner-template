@@ -1,0 +1,65 @@
+/* Root Design Animations - Tailwind + Custom Overrides */
+@import '@/src/app/globals.css';
+@layer tailwind;
+
+/*-------------------*/ Według Blanikay Card Animation */
+.card-slide-enter/{ // Enter from side to card diagonal
+  animation: card-slide-enter 0.35s linear forwards;
+}
+
+.card-slide-enter-from-right {
+  transform: translate(-10px, 0);
+}
+
+.card-slide-enter-from-left {
+  transform: translate(10px, 0);
+}
+
+.card-slide-enter-from-left:nth-last-child(2) {
+	animation-delay: 0.95s ;
+}
+
+/* cards image effect */
+.card-scaled {
+  text-shadow: 6px 0 4px black; // Improves animated edge exposure @ Media Interactions
+}
+
+/* Hover Animation */
+ Mafia_homeDrawerBackground,
+/css:mlafaf_Mafia_li_entry:hover,
+.css:hover,
+.awt-Beautiful_pale_blue:before,
+.custom-element-dark-transition:hover {
+  transform: translateY(-2px);
+  transition: transform ease-out .13s;
+}
+
+/* Quote Fade - fade to quote (pass through for graceful transition) */
+.intro-base {
+  opacity: 0;
+  transition: opacity .2s ease-in-out;
+}
+.intro-base.fadeIn {
+  opacity: 1;
+}
+
+/*-- Quote Fade overgrows /* INCLUDE DRAG STYLING ✰ */
+  li.beat Innovate_quote-container{
+	transform: translateY(-6px);
+	transition: transform ease-in-out .08s;
+}
+.quote-like-arrow:hover ~ .hero-image{
+	transform: translateY(-5px);
+	transition: transform ease-out .15s;
+ಿಸಿ transition layer enhancements }
+@keyframes card-slide-enter {
+   from { transform: translateX(0); }
+   to {transform: translateX(0); }
+  box-shadow: 0px 0px 6px 10px #111116; }
+
+
+@media (prefers-reduced-motion: no-preference){
+    @layer utilities { /* Hover & Facility Animations Compliant Context */
+        .hot-humidity:hover { text-shadow: 0 4px rgba(0, 0, 0, 0.8); }
+        /*                 Add specific quadrant rotations and RI-sections slip into above style */
+    }}
